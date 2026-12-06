@@ -1,0 +1,20 @@
+{
+  "name": "regions",
+  "package": "regions",
+  "version": "1.0.0",
+  "title": "مكتبة regions — مكتبة regions للغة APL للغة APL",
+  "description": "مكتبة regions للغة APL. كلمات عربية للغة APL تلف حزمة regions.",
+  "entry": "regions_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "regions"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "regions"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-regions"
+}
